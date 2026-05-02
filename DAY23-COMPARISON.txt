@@ -1,0 +1,82 @@
+                                                            PYTHON VS POWERBI
+
+
+
+
+🔹 1. WHAT THEY ARE
+Python → A programming language used for data analysis, automation, machine learning, and more.
+Power BI → A business intelligence (BI) tool used mainly for data visualization and dashboard creation.
+
+
+🔹 2. EASE OF USE
+Power BI
+Beginner-friendly (drag-and-drop interface)
+No coding required for most tasks
+
+Python
+Requires programming knowledge
+Steeper learning curve (especially for beginners)
+
+
+🔹 3. DATA HANDLING
+Python
+Handles large and complex datasets easily
+Libraries like pandas, numpy give full control
+
+Power BI
+Good for moderate-size data
+Uses Power Query for cleaning (less flexible than Python)
+
+
+🔹 4. DATA VISUALIZATION
+Power BI
+Excellent dashboards and interactive visuals
+Ready-made charts and easy sharing
+
+Python
+Libraries like matplotlib, seaborn, plotly
+More customizable but requires coding
+
+
+🔹 5.AUTOMATION AND ADVANCED ANALYSIS
+Python
+Strong in:
+Machine Learning
+Automation
+Statistical analysis
+Can build predictive models
+
+Power BI
+Limited advanced analytics
+Mostly used for reporting and insights
+
+
+🔹 6.REAL WORLD USE CASES
+Use Power BI when:
+Creating dashboards for business reports
+Sharing insights with non-technical users
+Visual storytelling
+
+Use Python when:
+Doing EDA (Exploratory Data Analysis)
+Handling large datasets
+Building machine learning models
+Automating data pipelines
+
+
+🔹 7. PERFORMANCE
+Python → Better for heavy computation and large-scale data
+Power BI → Can slow down with very large datasets
+
+
+🔹 8. CAREER PERSPECTIVE
+Python
+Data Analyst
+Data Scientist
+Machine Learning Engineer
+
+Power BI
+Business Analyst
+BI Developer
+Reporting Analyst
+
